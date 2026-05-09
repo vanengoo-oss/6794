@@ -26,7 +26,7 @@ local Window = WindUI:CreateWindow({
     Title = "TX自动翻译器",
     Transparent = true,
     Theme = "Dark",
-    Author = "Kenny开源",
+    Author = "137891开源",
     Icon = "languages",
     Size = UDim2.fromOffset(300, 300),
 })
